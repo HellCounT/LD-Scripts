@@ -1,2 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="LD Scripts"/>
+<index version="1" name="LD Scripts" commit="493ac1b665d5e8657c4d7a260674b39215af170c">
+  <category name="Items">
+    <reapack name="LD Bounce selected item to new track with FX.lua" type="script" desc="Bounce selected item to new track with FX">
+      <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/Items/LD%20Bounce%20selected%20item%20to%20new%20track%20with%20FX.lua</source>
+      </version>
+    </reapack>
+    <reapack name="LD Commit ARA or Take FX.lua" type="script" desc="Commit ARA or Take FX">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 Mono remains mono, stereo remains stereo. Track FX are temporarily bypassed. Original take is removed after successful render. Multiple selected items supported.\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/Items/LD%20Commit%20ARA%20or%20Take%20FX.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="MIDI">
+    <reapack name="LD MIDI Rhythm Cutter.lua" type="script" desc="MIDI Rhythm Cutter">
+      <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/MIDI/LD%20MIDI%20Rhythm%20Cutter.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="MIDI Editor">
+    <reapack name="LD Fix Note Ends After Quantization.lua" type="script" desc="Fix note ends to nearest SWING grid (safe extend, polished cut)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+{\*\listtable{\list\listtemplateid1{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelindent0{\leveltext\'01\u8226 ?;}{\levelnumbers;}\fi-360\li360\lin360 }{\listname ;}\listid1}
+}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 Only fixes note lengths (ENDS). No start quantize. End snaps to NEAREST swing-grid line:\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} if nearest is backward: trim to it\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} if nearest is forward: extend ONLY if no overlap with ANY note in take else cut to earliest blocking note START; then try snap that cut backward to swing-grid line (polish) Works on selected notes; if none selected, works on all notes in active MIDI take.\sa180\par}
+}
+]]></description>
+      </metadata>
+      <version name="2.0" author="Aithwel" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="midi_editor">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/MIDI%20Editor/LD%20Fix%20Note%20Ends%20After%20Quantization.lua</source>
+      </version>
+    </reapack>
+    <reapack name="LD Insert Scale Triad.lua" type="script" desc="Insert scale triad from mouse pitch using MIDI editor Key Snap">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 Inserts a triad at the mouse position and pitch. Requires the SWS extension (BR_ functions).\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="midi_editor">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/MIDI%20Editor/LD%20Insert%20Scale%20Triad.lua</source>
+      </version>
+    </reapack>
+    <reapack name="LD Split Note By Division.lua" type="script" desc="Split selected MIDI notes by musical subdivisions depending on time signature">
+      <version name="1.1" author="Aithwel" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="midi_editor">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/MIDI%20Editor/LD%20Split%20Note%20By%20Division.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Tracks">
+    <reapack name="LD Add Guitar Doubletrack.lua" type="script" desc="Add Guitar Doubletrack">
+      <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/Tracks/LD%20Add%20Guitar%20Doubletrack.lua</source>
+      </version>
+    </reapack>
+    <reapack name="LD Auto Rename Items With Track.lua" type="script" desc="Auto rename item takes when track is renamed">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+{\*\listtable{\list\listtemplateid1{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelindent0{\leveltext\'01\u8226 ?;}{\levelnumbers;}\fi-360\li360\lin360 }{\listname ;}\listid1}
+}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 Background ReaScript for REAPER. Watches track names in the current project. When a track is renamed, all media items on that track get their active take renamed to match the new track name.\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 Important:\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} Items are renamed ONLY when the track name actually changes.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} Manual item/take names are therefore not constantly overwritten.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} Items without an active take are ignored.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab \bullet \tab} Added/removed tracks are handled while the script is running.\sa180\par}
+}
+]]></description>
+      </metadata>
+      <version name="1.0" author="OpenAI" time="2026-12-05T16:23:26Z">
+        <changelog><![CDATA[Initial ReaPack release]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/493ac1b665d5e8657c4d7a260674b39215af170c/Tracks/LD%20Auto%20Rename%20Items%20With%20Track.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+{\*\listtable{\list\listtemplateid1{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelindent0{\leveltext\'01\u8226 ?;}{\levelnumbers;}\fi-360\li360\lin360 }{\listname ;}\listid1}
+{\list\listtemplateid2{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelindent0{\leveltext\'01\u8226 ?;}{\levelnumbers;}\fi-360\li360\lin360 }{\listname ;}\listid2}
+}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \outlinelevel0 \b \fs34 LD Scripts\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \u1053 ?\u1072 ?\u1073 ?\u1086 ?\u1088 ? ReaScript \u1076 ?\u1083 ?\u1103 ? REAPER \u1089 ? \u1091 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1082 ?\u1086 ?\u1081 ? \u1080 ? \u1086 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1083 ?\u1077 ?\u1085 ?\u1080 ?\u1103 ?\u1084 ?\u1080 ? \u1095 ?\u1077 ?\u1088 ?\u1077 ?\u1079 ? {\field{\*\fldinst{HYPERLINK "https://reapack.com/"}}{\fldrslt{\ul
+ReaPack
+}}}
+.\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 \u1059 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1082 ?\u1072 ?\par}
+{\pard \ql \f0 \fs24 \sa180 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab 1.\tab} \u1059 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1080 ? \u1088 ?\u1072 ?\u1089 ?\u1096 ?\u1080 ?\u1088 ?\u1077 ?\u1085 ?\u1080 ?\u1077 ? {\field{\*\fldinst{HYPERLINK "https://reapack.com/user-guide#installation"}}{\fldrslt{\ul
+ReaPack
+}}}
+ \u1080 ? \u1087 ?\u1077 ?\u1088 ?\u1077 ?\u1079 ?\u1072 ?\u1087 ?\u1091 ?\u1089 ?\u1090 ?\u1080 ? REAPER.\par}
+{\pard \ql \f0 \fs24 \sa180 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab 2.\tab} \u1054 ?\u1090 ?\u1082 ?\u1088 ?\u1086 ?\u1081 ? {\b Extensions \u8594 ? ReaPack \u8594 ? Manage repositories}.\par}
+{\pard \ql \f0 \fs24 \sa180 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab 3.\tab} \u1042 ?\u1099 ?\u1073 ?\u1077 ?\u1088 ?\u1080 ? {\b Import/export \u8594 ? Import repositories} \u1080 ? \u1074 ?\u1089 ?\u1090 ?\u1072 ?\u1074 ?\u1100 ? \u1072 ?\u1076 ?\u1088 ?\u1077 ?\u1089 ?:\par}
+{\pard \ql \f0 \fs24 \sa180 \li360 \ls1\ilvl0\fi0 \f1 \fs24 https://github.com/HellCounT/LD-Scripts/raw/main/index.xml\par}
+{\pard \ql \f0 \fs24 \sa180 \li360 \fi-360\ls1\ilvl0\tx360 {\listtext\tab 4.\tab} \u1054 ?\u1090 ?\u1082 ?\u1088 ?\u1086 ?\u1081 ? {\b Browse packages}, \u1085 ?\u1072 ?\u1081 ?\u1076 ?\u1080 ? \u1085 ?\u1091 ?\u1078 ?\u1085 ?\u1099 ?\u1077 ? \u1089 ?\u1082 ?\u1088 ?\u1080 ?\u1087 ?\u1090 ?\u1099 ? \u1080 ? \u1074 ?\u1099 ?\u1073 ?\u1077 ?\u1088 ?\u1080 ? {\b Install}.\sa180\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \u1044 ?\u1086 ?\u1073 ?\u1072 ?\u1074 ?\u1083 ?\u1077 ?\u1085 ?\u1080 ?\u1077 ? \u1088 ?\u1077 ?\u1087 ?\u1086 ?\u1079 ?\u1080 ?\u1090 ?\u1086 ?\u1088 ?\u1080 ?\u1103 ? \u1089 ?\u1072 ?\u1084 ?\u1086 ? \u1087 ?\u1086 ? \u1089 ?\u1077 ?\u1073 ?\u1077 ? \u1085 ?\u1077 ? \u1091 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1072 ?\u1074 ?\u1083 ?\u1080 ?\u1074 ?\u1072 ?\u1077 ?\u1090 ? \u1074 ?\u1089 ?\u1077 ? \u1087 ?\u1072 ?\u1082 ?\u1077 ?\u1090 ?\u1099 ?. \u1044 ?\u1083 ?\u1103 ? \u1072 ?\u1074 ?\u1090 ?\u1086 ?\u1084 ?\u1072 ?\u1090 ?\u1080 ?\u1095 ?\u1077 ?\u1089 ?\u1082 ?\u1086 ?\u1081 ? \u1091 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1082 ?\u1080 ? \u1085 ?\u1086 ?\u1074 ?\u1099 ?\u1093 ? \u1087 ?\u1072 ?\u1082 ?\u1077 ?\u1090 ?\u1086 ?\u1074 ? \u1084 ?\u1086 ?\u1078 ?\u1085 ?\u1086 ? \u1074 ?\u1082 ?\u1083 ?\u1102 ?\u1095 ?\u1080 ?\u1090 ?\u1100 ? {\b Options \u8594 ? Install new packages when synchronizing}.\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 \u1054 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1083 ?\u1077 ?\u1085 ?\u1080 ?\u1103 ?\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \u1047 ?\u1072 ?\u1087 ?\u1091 ?\u1089 ?\u1090 ?\u1080 ? {\b Extensions \u8594 ? ReaPack \u8594 ? Synchronize packages}. ReaPack \u1086 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1080 ?\u1090 ? \u1091 ?\u1078 ?\u1077 ? \u1091 ?\u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1083 ?\u1077 ?\u1085 ?\u1085 ?\u1099 ?\u1077 ? \u1089 ?\u1082 ?\u1088 ?\u1080 ?\u1087 ?\u1090 ?\u1099 ? \u1076 ?\u1086 ? \u1087 ?\u1086 ?\u1089 ?\u1083 ?\u1077 ?\u1076 ?\u1085 ?\u1080 ?\u1093 ? \u1089 ?\u1090 ?\u1072 ?\u1073 ?\u1080 ?\u1083 ?\u1100 ?\u1085 ?\u1099 ?\u1093 ? \u1074 ?\u1077 ?\u1088 ?\u1089 ?\u1080 ?\u1081 ?.\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 \u1057 ?\u1086 ?\u1076 ?\u1077 ?\u1088 ?\u1078 ?\u1080 ?\u1084 ?\u1086 ?\u1077 ?\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 | \u1050 ?\u1072 ?\u1090 ?\u1077 ?\u1075 ?\u1086 ?\u1088 ?\u1080 ?\u1103 ? | \u1057 ?\u1082 ?\u1088 ?\u1080 ?\u1087 ?\u1090 ? | \u1053 ?\u1072 ?\u1079 ?\u1085 ?\u1072 ?\u1095 ?\u1077 ?\u1085 ?\u1080 ?\u1077 ? | | --- | --- | --- | | Items | Bounce selected item to new track with FX | \u1056 ?\u1077 ?\u1085 ?\u1076 ?\u1077 ?\u1088 ?\u1080 ?\u1090 ? \u1074 ?\u1099 ?\u1073 ?\u1088 ?\u1072 ?\u1085 ?\u1085 ?\u1099 ?\u1081 ? item \u1085 ?\u1072 ? \u1085 ?\u1086 ?\u1074 ?\u1099 ?\u1081 ? \u1090 ?\u1088 ?\u1077 ?\u1082 ? \u1074 ?\u1084 ?\u1077 ?\u1089 ?\u1090 ?\u1077 ? \u1089 ? FX. | | Items | Commit ARA or Take FX | \u1055 ?\u1088 ?\u1080 ?\u1084 ?\u1077 ?\u1085 ?\u1103 ?\u1077 ?\u1090 ? ARA/Take FX \u1089 ? \u1089 ?\u1086 ?\u1093 ?\u1088 ?\u1072 ?\u1085 ?\u1077 ?\u1085 ?\u1080 ?\u1077 ?\u1084 ? mono/stereo. | | MIDI | MIDI Rhythm Cutter | \u1053 ?\u1072 ?\u1088 ?\u1077 ?\u1079 ?\u1072 ?\u1077 ?\u1090 ? MIDI items \u1087 ?\u1086 ? \u1088 ?\u1080 ?\u1090 ?\u1084 ?\u1091 ? guide item. | | MIDI Editor | Fix Note Ends After Quantization | \u1048 ?\u1089 ?\u1087 ?\u1088 ?\u1072 ?\u1074 ?\u1083 ?\u1103 ?\u1077 ?\u1090 ? \u1086 ?\u1082 ?\u1086 ?\u1085 ?\u1095 ?\u1072 ?\u1085 ?\u1080 ?\u1103 ? \u1085 ?\u1086 ?\u1090 ? \u1087 ?\u1086 ? swing-\u1089 ?\u1077 ?\u1090 ?\u1082 ?\u1077 ?. | | MIDI Editor | Insert Scale Triad | \u1042 ?\u1089 ?\u1090 ?\u1072 ?\u1074 ?\u1083 ?\u1103 ?\u1077 ?\u1090 ? \u1090 ?\u1088 ?\u1077 ?\u1079 ?\u1074 ?\u1091 ?\u1095 ?\u1080 ?\u1077 ? \u1087 ?\u1086 ? \u1087 ?\u1086 ?\u1079 ?\u1080 ?\u1094 ?\u1080 ?\u1080 ? \u1080 ? \u1074 ?\u1099 ?\u1089 ?\u1086 ?\u1090 ?\u1077 ? \u1082 ?\u1091 ?\u1088 ?\u1089 ?\u1086 ?\u1088 ?\u1072 ?. \u1058 ?\u1088 ?\u1077 ?\u1073 ?\u1091 ?\u1077 ?\u1090 ?\u1089 ?\u1103 ? SWS. | | MIDI Editor | Split Note By Division | \u1044 ?\u1077 ?\u1083 ?\u1080 ?\u1090 ? \u1074 ?\u1099 ?\u1073 ?\u1088 ?\u1072 ?\u1085 ?\u1085 ?\u1099 ?\u1077 ? \u1085 ?\u1086 ?\u1090 ?\u1099 ? \u1085 ?\u1072 ? \u1084 ?\u1091 ?\u1079 ?\u1099 ?\u1082 ?\u1072 ?\u1083 ?\u1100 ?\u1085 ?\u1099 ?\u1077 ? \u1076 ?\u1086 ?\u1083 ?\u1080 ?. | | Tracks | Add Guitar Doubletrack | \u1057 ?\u1086 ?\u1079 ?\u1076 ?\u1072 ?\u1105 ?\u1090 ? \u1087 ?\u1072 ?\u1087 ?\u1082 ?\u1091 ? \u1076 ?\u1083 ?\u1103 ? \u1079 ?\u1072 ?\u1087 ?\u1080 ?\u1089 ?\u1080 ? \u1075 ?\u1080 ?\u1090 ?\u1072 ?\u1088 ?\u1085 ?\u1086 ?\u1075 ?\u1086 ? \u1076 ?\u1072 ?\u1073 ?\u1083 ?\u1090 ?\u1088 ?\u1077 ?\u1082 ?\u1072 ?. | | Tracks | Auto Rename Items With Track | \u1055 ?\u1077 ?\u1088 ?\u1077 ?\u1080 ?\u1084 ?\u1077 ?\u1085 ?\u1086 ?\u1074 ?\u1099 ?\u1074 ?\u1072 ?\u1077 ?\u1090 ? active takes \u1087 ?\u1088 ?\u1080 ? \u1087 ?\u1077 ?\u1088 ?\u1077 ?\u1080 ?\u1084 ?\u1077 ?\u1085 ?\u1086 ?\u1074 ?\u1072 ?\u1085 ?\u1080 ?\u1080 ? \u1090 ?\u1088 ?\u1077 ?\u1082 ?\u1072 ?. |\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 \u1055 ?\u1091 ?\u1073 ?\u1083 ?\u1080 ?\u1082 ?\u1072 ?\u1094 ?\u1080 ?\u1103 ? \u1080 ?\u1079 ?\u1084 ?\u1077 ?\u1085 ?\u1077 ?\u1085 ?\u1080 ?\u1081 ?\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \u1050 ?\u1072 ?\u1078 ?\u1076 ?\u1099 ?\u1081 ? \u1087 ?\u1072 ?\u1082 ?\u1077 ?\u1090 ? \u1086 ?\u1087 ?\u1080 ?\u1089 ?\u1072 ?\u1085 ? \u1084 ?\u1077 ?\u1090 ?\u1072 ?\u1076 ?\u1072 ?\u1085 ?\u1085 ?\u1099 ?\u1084 ?\u1080 ? \u1074 ? \u1085 ?\u1072 ?\u1095 ?\u1072 ?\u1083 ?\u1077 ? {\f1 \fs24 .lua}-\u1092 ?\u1072 ?\u1081 ?\u1083 ?\u1072 ?:\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \f1 \fs24 -- @description Example script\line
+-- @author LD\line
+-- @version 1.1\line
+-- @changelog\line
+--   Fixed an issue.\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 \u1055 ?\u1086 ?\u1088 ?\u1103 ?\u1076 ?\u1086 ?\u1082 ? \u1088 ?\u1077 ?\u1083 ?\u1080 ?\u1079 ?\u1072 ?:\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls2\ilvl0\tx360 {\listtext\tab 1.\tab} \u1048 ?\u1079 ?\u1084 ?\u1077 ?\u1085 ?\u1080 ?\u1090 ?\u1100 ? \u1089 ?\u1082 ?\u1088 ?\u1080 ?\u1087 ?\u1090 ?.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls2\ilvl0\tx360 {\listtext\tab 2.\tab} \u1055 ?\u1086 ?\u1074 ?\u1099 ?\u1089 ?\u1080 ?\u1090 ?\u1100 ? \u1077 ?\u1075 ?\u1086 ? {\f1 \fs24 @version} \u1080 ? \u1086 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1080 ?\u1090 ?\u1100 ? {\f1 \fs24 @changelog}. \u1041 ?\u1077 ?\u1079 ? \u1087 ?\u1086 ?\u1074 ?\u1099 ?\u1096 ?\u1077 ?\u1085 ?\u1080 ?\u1103 ? \u1074 ?\u1077 ?\u1088 ?\u1089 ?\u1080 ?\u1080 ? ReaPack \u1085 ?\u1077 ? \u1087 ?\u1088 ?\u1077 ?\u1076 ?\u1083 ?\u1086 ?\u1078 ?\u1080 ?\u1090 ? \u1086 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1083 ?\u1077 ?\u1085 ?\u1080 ?\u1077 ?.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls2\ilvl0\tx360 {\listtext\tab 3.\tab} \u1054 ?\u1090 ?\u1087 ?\u1088 ?\u1072 ?\u1074 ?\u1080 ?\u1090 ?\u1100 ? \u1080 ?\u1079 ?\u1084 ?\u1077 ?\u1085 ?\u1077 ?\u1085 ?\u1080 ?\u1103 ? \u1074 ? \u1074 ?\u1077 ?\u1090 ?\u1082 ?\u1091 ? {\f1 \fs24 main}.\par}
+{\pard \ql \f0 \fs24 \sa0 \li360 \fi-360\ls2\ilvl0\tx360 {\listtext\tab 4.\tab} GitHub Actions \u1087 ?\u1088 ?\u1086 ?\u1074 ?\u1077 ?\u1088 ?\u1080 ?\u1090 ? \u1087 ?\u1072 ?\u1082 ?\u1077 ?\u1090 ?\u1099 ? \u1080 ? \u1072 ?\u1074 ?\u1090 ?\u1086 ?\u1084 ?\u1072 ?\u1090 ?\u1080 ?\u1095 ?\u1077 ?\u1089 ?\u1082 ?\u1080 ? \u1086 ?\u1073 ?\u1085 ?\u1086 ?\u1074 ?\u1080 ?\u1090 ? {\f1 \fs24 index.xml}.\sa180\par}
+{\pard \ql \f0 \fs24 \sa180 \li0 \fi0 {\f1 \fs24 index.xml} \u8212- \u1075 ?\u1077 ?\u1085 ?\u1077 ?\u1088 ?\u1080 ?\u1088 ?\u1091 ?\u1077 ?\u1084 ?\u1099 ?\u1081 ? \u1092 ?\u1072 ?\u1081 ?\u1083 ?, \u1074 ?\u1088 ?\u1091 ?\u1095 ?\u1085 ?\u1091 ?\u1102 ? \u1077 ?\u1075 ?\u1086 ? \u1088 ?\u1077 ?\u1076 ?\u1072 ?\u1082 ?\u1090 ?\u1080 ?\u1088 ?\u1086 ?\u1074 ?\u1072 ?\u1090 ?\u1100 ? \u1085 ?\u1077 ? \u1085 ?\u1091 ?\u1078 ?\u1085 ?\u1086 ?. \u1050 ?\u1072 ?\u1090 ?\u1072 ?\u1083 ?\u1086 ?\u1075 ?\u1080 ? \u1074 ?\u1077 ?\u1088 ?\u1093 ?\u1085 ?\u1077 ?\u1075 ?\u1086 ? \u1091 ?\u1088 ?\u1086 ?\u1074 ?\u1085 ?\u1103 ? \u1089 ?\u1090 ?\u1072 ?\u1085 ?\u1086 ?\u1074 ?\u1103 ?\u1090 ?\u1089 ?\u1103 ? \u1082 ?\u1072 ?\u1090 ?\u1077 ?\u1075 ?\u1086 ?\u1088 ?\u1080 ?\u1103 ?\u1084 ?\u1080 ? ReaPack; \u1089 ?\u1082 ?\u1088 ?\u1080 ?\u1087 ?\u1090 ?\u1099 ? \u1074 ? \u1082 ?\u1086 ?\u1088 ?\u1085 ?\u1077 ? \u1088 ?\u1077 ?\u1087 ?\u1086 ?\u1079 ?\u1080 ?\u1090 ?\u1086 ?\u1088 ?\u1080 ?\u1103 ? \u1085 ?\u1077 ? \u1080 ?\u1085 ?\u1076 ?\u1077 ?\u1082 ?\u1089 ?\u1080 ?\u1088 ?\u1091 ?\u1102 ?\u1090 ?\u1089 ?\u1103 ?.\par}
+}
+]]></description>
+  </metadata>
+</index>
