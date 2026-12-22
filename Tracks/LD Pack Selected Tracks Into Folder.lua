@@ -1,8 +1,8 @@
 --[[
     @description Pack selected tracks into a named folder
     @author LD
-    @version 1.0
-    @changelog Initial release
+    @version 1.1
+    @changelog Keep tracks below the selection outside the new folder
     @about
       Creates a named folder above the topmost selected track and moves all
       selected tracks into it. Non-contiguous selections are grouped in their
@@ -80,10 +80,23 @@ local function main()
 
     reaper.SetMediaTrackInfo_Value(folder, "I_FOLDERDEPTH", 1)
 
-    -- Move the original selection above the top selected track and make it
-    -- a child of the new folder immediately preceding that position.
+    -- Group the original selection immediately below the new folder.
     select_tracks(tracks)
-    reaper.ReorderSelectedTracks(top_index + 1, 1)
+    reaper.ReorderSelectedTracks(top_index + 1, 0)
+
+    -- Close only the new folder after the last selected track. Any existing
+    -- folder closures on that track are preserved by decreasing the depth.
+    local last_track = tracks[#tracks]
+    local last_depth = reaper.GetMediaTrackInfo_Value(
+        last_track,
+        "I_FOLDERDEPTH"
+    )
+
+    reaper.SetMediaTrackInfo_Value(
+        last_track,
+        "I_FOLDERDEPTH",
+        last_depth - 1
+    )
 
     reaper.SetOnlyTrackSelected(folder)
 
