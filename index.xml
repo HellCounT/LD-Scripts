@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="LD Scripts" commit="430836f566146744679af6b809c0274aa7a21529">
+<index version="1" name="LD Scripts" commit="8079bade2d7a9095fc03774af89e58a2012cc21a">
   <category name="Items">
     <reapack name="LD Bounce selected item to new track with FX.lua" type="script" desc="Bounce selected item to new track with FX">
       <version name="1.0" author="LD" time="2026-12-05T16:23:26Z">
@@ -117,6 +117,10 @@
       <version name="1.0" author="LD" time="2026-12-22T13:11:30Z">
         <changelog><![CDATA[Initial release]]></changelog>
         <source main="main">https://github.com/HellCounT/LD-Scripts/raw/430836f566146744679af6b809c0274aa7a21529/Tracks/LD%20Pack%20Selected%20Tracks%20Into%20Folder.lua</source>
+      </version>
+      <version name="1.1" author="LD" time="2026-12-22T14:05:11Z">
+        <changelog><![CDATA[Keep tracks below the selection outside the new folder]]></changelog>
+        <source main="main">https://github.com/HellCounT/LD-Scripts/raw/8079bade2d7a9095fc03774af89e58a2012cc21a/Tracks/LD%20Pack%20Selected%20Tracks%20Into%20Folder.lua</source>
       </version>
     </reapack>
   </category>
