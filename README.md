@@ -32,6 +32,7 @@
 | MIDI Editor | Split Note By Division | Делит выбранные ноты на музыкальные доли. |
 | Tracks | Add Guitar Doubletrack | Создаёт папку для записи гитарного даблтрека. |
 | Tracks | Auto Rename Items With Track | Переименовывает active takes при переименовании трека. |
+| Tracks | Pack Selected Tracks Into Folder | Упаковывает выбранные треки в именованную папку-шину. |
 
 ## Публикация изменений
 
